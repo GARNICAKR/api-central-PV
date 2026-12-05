@@ -1,0 +1,24 @@
+{
+  "name": "api-central-superpaty",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Base del servidor central de SuperPaty",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "nodemon --watch src --watch .env --ext js,json,env --exec node src/server.js",
+    "start": "node src/server.js",
+    "create-admin": "node src/create-admin.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.19.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
